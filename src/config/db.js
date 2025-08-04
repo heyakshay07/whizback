@@ -13,7 +13,7 @@ export const connectToDatabase = async () => {
       database: process.env.DB_NAME,
       port: process.env.DB_PORT,
     });
-
+    console.log("database",db)
     console.log('Database connection successful!');
   } catch (error) {
     console.error('Database connection failed:', error.message);

@@ -33,7 +33,7 @@ export const register = async (req, res) => {
 
 export const signIn = async (req, res) => {
   const { email, password } = req.body;
-
+   console.log("email", email, password)
   // Input validation
   if (!email || !password) {
     return res
